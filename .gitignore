@@ -17,3 +17,8 @@ desktop.ini
 .DS_Store
 
 site/version.txt
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
